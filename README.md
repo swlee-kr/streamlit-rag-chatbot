@@ -4,6 +4,8 @@
 
 **👉 배포 주소: https://tax-chatbot-kr.streamlit.app/**
 
+![소득세 챗봇 실행 화면](docs/screenshot.png)
+
 ## 주요 기능
 
 - **소득세법 기반 답변**: Pinecone에 저장된 소득세법 조문을 검색해서 근거 조문과 함께 답변합니다
