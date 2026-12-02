@@ -1,0 +1,8 @@
+streamlit
+docx2txt
+langchain-community
+langchain-pinecone
+pinecone
+langchain-google-genai
+langchain-classic
+python-dotenv
