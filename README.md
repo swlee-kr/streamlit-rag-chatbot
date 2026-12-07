@@ -65,3 +65,6 @@ streamlit run chat.py
 
 > Pinecone의 `tax-index-gemini` 인덱스에 소득세법 문서가 미리 저장되어 있어야 합니다.
 
+## 참고
+접근권한을 얻어야 배포 확인가능
+
